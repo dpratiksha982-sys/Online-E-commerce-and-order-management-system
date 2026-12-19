@@ -10,6 +10,7 @@ The online E-commerce and order management system is a web base application wher
 5. Owner
 
 ## Users Stories
+|-|-|
 | US-01| As a customer,I want to search and filter products,so that I can easily find the products I need.|
 |US-02| As a Customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout.|
 |US-03| As a Customer, I want to make secure online payments, so that I can complete my purchase safely.|
