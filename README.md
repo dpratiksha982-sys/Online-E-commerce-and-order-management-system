@@ -19,6 +19,7 @@ The online E-commerce and order management system is a web base application wher
 |US-06| As a Store Admin, I want to receive low-stock alerts, so that I can restock products on time.|
 |US-07| AS a Customer, I want to give product ratings and reviews, so that I can share my shopping experience with others.|
 |US-08| As a Customer, I want to request returns and refunds within 7 days of delivery, so that I can get a refund for defective products.|
+|-|-|
 ## Acceptance Criteria(Given-When-Then)
 
 ### US-01:Search and Filter Products
