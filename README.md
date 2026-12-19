@@ -3,11 +3,11 @@
 ## Introduction
 The online E-commerce and order management system is a web base application where customer can search product add item to there shopping cards making track there orders.
 ## Stakeholders
-1.Customer
-2.Admin
-3.supplier 
-4.Product
-5.Owner
+1. Customer
+2. Admin
+3. supplier 
+4. Product
+5. Owner
 
 ## Users Stories
 | US-01| As a customer,I want to search and filter products,so that I can easily find the products I need.|
