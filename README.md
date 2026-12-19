@@ -11,13 +11,13 @@ The online E-commerce and order management system is a web base application wher
 
 ## Users Stories
 |-|-|
-| US-01| As a customer,I want to search and filter products,so that I can easily find the products I need.|
-|US-02| As a Customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout.|
-|US-03| As a Customer, I want to make secure online payments, so that I can complete my purchase safely.|
-|US-04| AS a Customer, I want to track my orders, so that I can know the current delivery status.|
-|US-05| AS a Store Admin, I want to add,edit, and delete product listings, so that I can manage the product catalog.|
-|US-06| As a Store Admin, I want to receive low-stock alerts, so that I can restock products on time.|
-|US-07| AS a Customer, I want to give product ratings and reviews, so that I can share my shopping experience with others.|
+| US-01| As a customer,I want to search and filter products,so that I can easily find the products I need.||-|-|
+|US-02| As a Customer, I want to add and remove items from my shopping cart, so that I can manage my order before checkout.||-|-|
+|US-03| As a Customer, I want to make secure online payments, so that I can complete my purchase safely.||-|-|
+|US-04| AS a Customer, I want to track my orders, so that I can know the current delivery status.||-|-|
+|US-05| AS a Store Admin, I want to add,edit, and delete product listings, so that I can manage the product catalog.||-|-|
+|US-06| As a Store Admin, I want to receive low-stock alerts, so that I can restock products on time.||-|-|
+|US-07| AS a Customer, I want to give product ratings and reviews, so that I can share my shopping experience with others.||-|-|
 |US-08| As a Customer, I want to request returns and refunds within 7 days of delivery, so that I can get a refund for defective products.|
 |-|-|
 ## Acceptance Criteria(Given-When-Then)
