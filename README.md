@@ -5,7 +5,7 @@ The online E-commerce and order management system is a web base application wher
 ## Stakeholders
 1.Customer
 2.Admin
-3.supplier
+3.supplier 
 4.Product
 5.Owner
 
